@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core System Colors */
+    --color-background: #FAFBFC; /* gray-50 */
+    --color-foreground: #2C3E50; /* slate-700 */
+    --color-border: #E5E7EB; /* gray-200 */
+    --color-input: #F8F9FA; /* gray-50 */
+    --color-ring: #1B365D; /* blue-900 */
+    
+    /* Card & Surface Colors */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #2C3E50; /* slate-700 */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C3E50; /* slate-700 */
+    --color-muted: #F8F9FA; /* gray-50 */
+    --color-muted-foreground: #7F8C8D; /* gray-500 */
+    
+    /* Brand Colors */
+    --color-primary: #1B365D; /* blue-900 */
+    --color-primary-foreground: #FFFFFF; /* white */
+    --color-secondary: #E67E22; /* orange-600 */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* State Colors */
+    --color-destructive: #E74C3C; /* red-600 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    --color-accent: #F39C12; /* orange-500 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    --color-success: #27AE60; /* green-600 */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #F1C40F; /* yellow-500 */
+    --color-warning-foreground: #1F2937; /* gray-800 */
+    --color-error: #E74C3C; /* red-600 */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #2C3E50; /* slate-700 */
+    --color-text-secondary: #7F8C8D; /* gray-500 */
+    
+    /* Surface Colors */
+    --color-surface: #F8F9FA; /* gray-50 */
+    
+    /* Action Colors */
+    --color-action: #FF3D00; /* red-600 */
+    --color-action-foreground: #FFFFFF; /* white */
+    
+    /* Heritage Tech Fusion Colors */
+    --color-tech-deep: #1A237E; /* indigo-900 */
+    --color-tech-deep-foreground: #FFFFFF; /* white */
+    --color-african-energy: #FF6F00; /* orange-700 */
+    --color-african-energy-foreground: #FFFFFF; /* white */
+    --color-trust-charcoal: #37474F; /* blue-gray-700 */
+    --color-trust-charcoal-foreground: #FFFFFF; /* white */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+  }
+  
+  .font-accent {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}
