@@ -1,138 +1,144 @@
-# AI-KARANGUÉ Launch Event Management
+# 🎟️ AI-KARANGUÉ — Event Management & Registration Platform
 
-Une application React moderne pour la gestion des inscriptions à l'événement de lancement d'AI-KARANGUÉ, incluant un portail d'inscription pour les participants et un centre de presse pour les médias.
+> **Built with React 18 · Supabase · Vite · TailwindCSS · Framer Motion**  
+> A full-stack event management web app with participant registration, press portal, and role-based authentication.
 
-## 🚀 Fonctionnalités
+---
 
-- **React 18** - Version React avec améliorations de rendu et fonctionnalités concurrentes
-- **Supabase** - Backend-as-a-Service pour l'authentification et la base de données
-- **Vite** - Outil de build ultra-rapide et serveur de développement
-- **TailwindCSS** - Framework CSS utility-first avec personnalisation étendue
-- **React Router v6** - Routage déclaratif pour les applications React
-- **Authentification** - Système d'authentification complet avec Supabase
-- **Gestion des formulaires** - React Hook Form pour une gestion efficace des formulaires
-- **Animation** - Framer Motion pour des animations UI fluides
-- **Responsive Design** - Interface adaptée à tous les appareils
+## 🌍 Project Context
 
-## 📋 Prérequis
+Built for the official launch event of **AI-KARANGUÉ**, a road safety AI initiative in Senegal. This platform manages the full event lifecycle — from public registration to media accreditation.
 
-- Node.js (v14.x ou plus récent)
-- npm ou yarn
-- Compte Supabase (gratuit)
+---
 
-## 🛠️ Installation
+## ✨ Features
 
-1. Clonez le repository :
-   ```bash
-   git clone https://github.com/votre-username/ai-karangu-launch.git
-   cd ai-karangu-launch
-   ```
+- **📝 Registration Portal** — Public-facing event sign-up with form validation
+- **📰 Press & Media Center** — Dedicated press kit portal for journalists and media partners
+- **🔐 Authentication System** — Full sign-up/login with role-based access (admin, media, attendee)
+- **🎨 Smooth Animations** — Fluid UI transitions powered by Framer Motion
+- **📱 Fully Responsive** — Works perfectly on mobile, tablet, and desktop
+- **🗄️ Real-time Database** — Live data sync with Supabase (PostgreSQL)
+- **⚡ Lightning Fast** — Built with Vite for instant dev and optimized production builds
 
-2. Installez les dépendances :
-   ```bash
-   npm install
-   ```
+---
 
-3. Configurez les variables d'environnement :
-   ```bash
-   cp .env.example .env
-   ```
-   
-   Puis éditez le fichier `.env` avec vos informations Supabase :
-   ```
-   VITE_SUPABASE_URL=votre_url_supabase
-   VITE_SUPABASE_ANON_KEY=votre_clé_anon_supabase
-   ```
+## 🛠️ Tech Stack
 
-4. Démarrez le serveur de développement :
-   ```bash
-   npm start
-   ```
+| Layer | Technology |
+|---|---|
+| Frontend | React 18 + JSX |
+| Styling | TailwindCSS (Forms, Typography, Aspect Ratio plugins) |
+| Animation | Framer Motion |
+| Routing | React Router v6 |
+| Forms | React Hook Form |
+| Backend | Supabase (Auth + PostgreSQL) |
+| Build Tool | Vite |
+| Database | PostgreSQL via Supabase migrations |
 
-## 🗄️ Configuration Supabase
+---
 
-1. Créez un projet sur [Supabase](https://supabase.com)
-2. Exécutez la migration SQL fournie dans `supabase/migrations/`
-3. Copiez l'URL du projet et la clé anonyme dans votre fichier `.env`
-4. Activez l'authentification par email dans les paramètres Supabase
-
-## 📁 Structure du Projet
+## 📂 Project Structure
 
 ```
-ai-karangu-launch/
-├── public/                    # Assets statiques
+e-invitation/
+│
 ├── src/
-│   ├── components/            # Composants UI réutilisables
-│   │   └── ui/               # Composants UI de base
-│   ├── contexts/             # Contextes React (Auth)
-│   ├── lib/                  # Configuration Supabase
-│   ├── pages/                # Pages de l'application
-│   │   ├── event-registration-portal/  # Portail d'inscription
-│   │   └── media-center-press-kit/     # Centre de presse
-│   ├── services/             # Services API
-│   ├── styles/               # Styles globaux
-│   └── utils/                # Utilitaires
-├── supabase/
-│   └── migrations/           # Migrations de base de données
-├── .env.example              # Template des variables d'environnement
-└── README.md
+│   ├── components/ui/          # Reusable UI components
+│   ├── contexts/               # React Auth context
+│   ├── lib/                    # Supabase client config
+│   ├── pages/
+│   │   ├── event-registration-portal/   # Public registration
+│   │   └── media-center-press-kit/      # Press & media portal
+│   ├── services/               # API service layer
+│   └── utils/                  # Helper functions
+├── supabase/migrations/        # Database schema
+├── index.html
+├── vite.config.mjs
+├── tailwind.config.js
+└── package.json
 ```
 
-## 🎯 Pages Disponibles
+---
 
-- **/** - Portail d'inscription à l'événement
-- **/media-center-press-kit** - Centre de presse et kit média
-- **/event-registration-portal** - Portail d'inscription (alias)
+## ⚡ Quick Start
 
-## 🔐 Authentification
+### 1. Clone & install
+```bash
+git clone https://github.com/bint-imam00/e-invitation.git
+cd e-invitation
+npm install
+```
 
-L'application utilise Supabase Auth avec :
-- Inscription par email
-- Connexion par email/mot de passe
-- Gestion des rôles (admin, media, attendee)
-- Sessions persistantes
+### 2. Configure environment
+```bash
+cp .env.example .env
+```
+Edit `.env` with your Supabase credentials:
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_anon_key
+```
 
-## 🎨 Styling
+### 3. Set up database
+Run the SQL migration in `supabase/migrations/` on your Supabase project.
 
-Ce projet utilise Tailwind CSS avec :
-- Plugin Forms pour le styling des formulaires
-- Plugin Typography pour le styling du texte
-- Plugin Aspect Ratio pour les éléments responsifs
-- Animations fluides avec Framer Motion
+### 4. Start development server
+```bash
+npm start
+```
 
-## 📦 Déploiement
+---
 
-Construisez l'application pour la production :
+## 🎯 Available Pages
+
+| Route | Description |
+|---|---|
+| `/` | Main event registration portal |
+| `/event-registration-portal` | Registration (alias) |
+| `/media-center-press-kit` | Press kit & media center |
+
+---
+
+## 🔐 Authentication Roles
+
+| Role | Access |
+|---|---|
+| `attendee` | Register and view event details |
+| `media` | Access press kit and media resources |
+| `admin` | Full access + participant management |
+
+---
+
+## 📦 Build for Production
 
 ```bash
 npm run build
+npm run serve  # Preview production build
 ```
 
-L'application sera construite dans le dossier `build/`.
+---
 
-## 🔧 Scripts Disponibles
+## 💡 Adaptable For
 
-- `npm start` - Démarre le serveur de développement
-- `npm run build` - Construit l'application pour la production
-- `npm run serve` - Aperçu de la version de production
+- 🎪 Any event — conferences, concerts, weddings, hackathons
+- 🌍 NGO or government event management
+- 🏢 Corporate registration systems
+- 🎓 Academic conference portals
 
-## 🤝 Contribution
+---
 
-1. Fork le projet
-2. Créez une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
-3. Committez vos changements (`git commit -m 'Add some AmazingFeature'`)
-4. Push vers la branche (`git push origin feature/AmazingFeature`)
-5. Ouvrez une Pull Request
+## 👩🏾‍💻 Author
 
-## 📄 Licence
+**Aïcha Mbaye** — Full-Stack & AI Developer  
+CTO @ Art'beau-rescence | Big Data Graduate, Dakar Institute of Technology  
+📍 Dakar, Senegal
 
-Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
+> Available for freelance missions in React development, full-stack web apps, and Supabase integration.  
+> 🔗 [GitHub Profile](https://github.com/bint-imam00)
 
-## 🙏 Remerciements
+---
 
-- Construit avec [Rocket.new](https://rocket.new)
-- Propulsé par React et Vite
-- Stylisé avec Tailwind CSS
-- Backend avec Supabase
+## 📄 License
 
-Construit avec ❤️ sur Rocket.new
+This project is open source and available under the [MIT License](LICENSE).
